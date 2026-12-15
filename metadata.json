@@ -1,0 +1,6 @@
+{
+  "name": "InAmigos Foundation Fundraising Drive",
+  "description": "Support stray animal food, veterinary care, and child education with InAmigos Foundation. Donate directly via verified UPI or bank transfer, confirm your contribution, and receive your Donor Certificate.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
